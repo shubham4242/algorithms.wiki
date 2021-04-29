@@ -14,3 +14,4 @@ Algorithms:
 11. Voronoi-Delaunay diagrams, Flip algorithm.
 12. Hopcroft–Karp Algorithm
 13. Karger’s algorithm for Minimum Cut
+14. genetic algorithm
