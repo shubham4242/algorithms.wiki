@@ -1,0 +1,16 @@
+Welcome to the algorithms wiki!
+
+Algorithms:
+
+1. Aho corasick algorithms.
+2. A star shortest path algorithm.
+3. String hashing using Polynomial rolling hash function
+4. KMP Algorithm
+5. Rabin-Karp and finite automaton algorithm
+6. Edmonds-Karp algorithm
+8. Convex Hull
+9. Segment intersection
+10. Closest-pair
+11. Voronoi-Delaunay diagrams, Flip algorithm.
+12. Hopcroft–Karp Algorithm
+13. Karger’s algorithm for Minimum Cut
