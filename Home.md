@@ -16,3 +16,4 @@ Algorithms:
 13. Karger’s algorithm for Minimum Cut
 14. genetic algorithm
 15. AVL
+16. Dijkstra’s shortest path algorithm
