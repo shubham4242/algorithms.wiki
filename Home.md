@@ -15,3 +15,4 @@ Algorithms:
 12. Hopcroft–Karp Algorithm
 13. Karger’s algorithm for Minimum Cut
 14. genetic algorithm
+15. AVL
