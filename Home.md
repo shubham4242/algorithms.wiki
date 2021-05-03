@@ -20,3 +20,5 @@ Algorithms:
 17. Kosaraju’s algorithm
 18. Floyd warshall algorithm
 19. Ukkonen’s Suffix Tree Construction
+20. Heap Sort
+21. Quick Sort
