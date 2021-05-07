@@ -22,3 +22,5 @@ Algorithms:
 19. Ukkonen’s Suffix Tree Construction
 20. Heap Sort
 21. Quick Sort
+22. Josephus problem
+23. Dining Philosopher Problem
