@@ -25,3 +25,4 @@ Algorithms:
 22. Josephus problem
 23. Dining Philosopher Problem
 24. Kadane's Algorithm
+25. 0-1 BFS
