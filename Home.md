@@ -26,4 +26,5 @@ Algorithms:
 23. Dining Philosopher Problem
 24. Kadane's Algorithm
 25. 0-1 BFS
-26. Heap’s Algorithm
+26. Heap’s Algorithm for generating permutations
+27. Steinhaus–Johnson–Trotter algorithm
