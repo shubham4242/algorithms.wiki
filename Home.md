@@ -28,3 +28,4 @@ Algorithms:
 25. 0-1 BFS
 26. Heap’s Algorithm for generating permutations
 27. Steinhaus–Johnson–Trotter algorithm
+28. bron–kerbosch algorithm for maximum clique.
