@@ -29,3 +29,4 @@ Algorithms:
 26. Heap’s Algorithm for generating permutations
 27. Steinhaus–Johnson–Trotter algorithm
 28. bron–kerbosch algorithm for maximum clique.
+29. Topological sort
